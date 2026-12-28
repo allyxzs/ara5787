@@ -1,0 +1,7 @@
+name: ara5787
+version: 1.0.0
+description: ARA 5787 Chronicler Collection Metadata memory agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
